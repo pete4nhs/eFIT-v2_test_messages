@@ -64,7 +64,7 @@ st.set_page_config(
 
 # ADD NEW LOGO for London Region
 #st.image('input_data_other/london_logos_n_name.png', width=1050)             # this is for streamlit i.e. not stlite version
-st.image('https://raw.githubusercontent.com/pete4nhs/eFIT-v2.0/main/input_data_other/london_logos_n_name.png',width=200)
+st.image('https://raw.githubusercontent.com/pete4nhs/eFIT-v2.0/main/input_data_other/london_logos_n_name.png',width=1050)
 
 #These 17 lines make you insert text from a 'markdown' file (text written as markdown)
 #by reading in the file
